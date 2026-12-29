@@ -22,24 +22,24 @@ let package = Package(
         // Targets can depend on other targets in this package and products from dependencies.
         .binaryTarget(
             name: "TXLiteAVSDK_Live",
-            url: "https://liteav.sdk.qcloud.com/download/spm/13.6/live/13.6.0.21659/TXLiteAVSDK_Live.xcframework.zip",
-            checksum: "35392baaa83006c01ff5578e79a903bc5fe89c7bee8bb84cb41ce1dfd57b5b77"
+            url: "https://liteav.sdk.qcloud.com/download/spm/13.7/live/13.7.0.21978/TXLiteAVSDK_Live.xcframework.zip",
+            checksum: "c549c296226f85acbdf1edee667a93e835770c8721ea6b1fd802b038daf2cd9a"
         ),
       
         .binaryTarget(
             name: "TXFFmpeg",
-            url: "https://liteav.sdk.qcloud.com/download/spm/13.6/live/13.6.0.21659/TXFFmpeg.xcframework.zip",
-            checksum: "4c508c27bf628800ea0b7c501a6ef1339da05f77bd626e2921f661e44996b41b"
+            url: "https://liteav.sdk.qcloud.com/download/spm/13.7/live/13.7.0.21978/TXFFmpeg.xcframework.zip",
+            checksum: "de6e4932e805af7cf039d5cfe20ff541522fa0d0ac98599ba1a9cdf662213656"
         ),
         .binaryTarget(
             name: "TXLiteAVSDK_ReplayKitExt",
-            url: "https://liteav.sdk.qcloud.com/download/spm/13.6/live/13.6.0.21659/TXLiteAVSDK_ReplayKitExt.xcframework.zip",
-            checksum: "66c2e780290b436ef2de1126a96db8f938ca0a2117f5b2a4be0e0694bf256084"
+            url: "https://liteav.sdk.qcloud.com/download/spm/13.7/live/13.7.0.21978/TXLiteAVSDK_ReplayKitExt.xcframework.zip",
+            checksum: "62898e11bc4ccaaed147eb042470e8233c774e832ce80b46aafcdd3aa1750e23"
         ),
         .binaryTarget(
             name: "TXSoundTouch",
-            url: "https://liteav.sdk.qcloud.com/download/spm/13.6/live/13.6.0.21659/TXSoundTouch.xcframework.zip",
-            checksum: "5637258b729cf184d9d2a1dc2bbe4d1072b7eb6342c044228a15d2d2e885ceb6"
+            url: "https://liteav.sdk.qcloud.com/download/spm/13.7/live/13.7.0.21978/TXSoundTouch.xcframework.zip",
+            checksum: "96a262f882a2bbf2bcadc869d2d1edbda9b589f6305bc104674a62ac1b9d71ed"
         ),.target(
             name: "Live_SwiftPM",
             dependencies: [
